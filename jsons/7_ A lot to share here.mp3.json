@@ -1,0 +1,33 @@
+{
+    "chunks": [
+        {
+            "number": "7",
+            "tital": " A lot to share here",
+            "start": 0.0,
+            "end": 5.2,
+            "text": " a lot of jargons about the system design, the database scalability, the database design,"
+        },
+        {
+            "number": "7",
+            "tital": " A lot to share here",
+            "start": 5.2,
+            "end": 11.120000000000001,
+            "text": " the database optimization, performance, monitoring, all these jargons that you have thought about."
+        },
+        {
+            "number": "7",
+            "tital": " A lot to share here",
+            "start": 12.0,
+            "end": 18.32,
+            "text": " I enjoyed the month and I'm still aggressively reading a lot of books, so that's what we'll"
+        },
+        {
+            "number": "7",
+            "tital": " A lot to share here",
+            "start": 18.32,
+            "end": 19.84,
+            "text": " be sharing on this one. But this..."
+        }
+    ],
+    "text": " a lot of jargons about the system design, the database scalability, the database design, the database optimization, performance, monitoring, all these jargons that you have thought about. I enjoyed the month and I'm still aggressively reading a lot of books, so that's what we'll be sharing on this one. But this..."
+}
