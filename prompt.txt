@@ -1,0 +1,8 @@
+Hear are video chunks containing video tital, video number, start time in sec, end time in sec,the text at that time:
+
+[{"tital":" A lot to share here","number":"9","start":13.6,"end":19.44,"text":" AI system design and database definitely will be core focus, but this doesn't means I will not be"},{"tital":" A lot to share here","number":"3","start":5.76,"end":10.2,"text":" The second subject that I have studied quite a lot is system design."},{"tital":" A lot to share here","number":"3","start":14.48,"end":19.64,"text":" A vehicle system to that scale to millions and they are actively running and I help them"}]
+----------------------------------------------
+
+core focus of ai system
+User asked this question related to the video chunks, you have to answer where and how much content is taught in which video ( in which video and at wht timestamp) and guide the user to go that particular video.
+if user asks unrelated question, tell him that you can only answer question related to the course
